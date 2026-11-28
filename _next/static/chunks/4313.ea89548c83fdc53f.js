@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[4313,2359],{12359:function(e,n,u){u.d(n,{Z:function(){return s}});let s=(0,u(77880).Z)("Minus",[["path",{d:"M5 12h14",key:"1ays0h"}]])}}]);
