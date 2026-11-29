@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[1643],{91643:function(n,t,e){e.d(t,{R0:function(){return r},RS:function(){return u},av:function(){return c}});let u="gotit.gg";u.split(".")[0];let r={brand:u},c=n=>n.replace(/^VOILA(?=[\s:：])/,u)}}]);
