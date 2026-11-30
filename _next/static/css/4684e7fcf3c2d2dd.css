@@ -1,0 +1,1 @@
+body:has([data-closed-sheet]) [data-account]{display:none}
