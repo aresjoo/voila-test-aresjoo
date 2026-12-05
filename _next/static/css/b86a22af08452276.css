@@ -1,0 +1,1 @@
+.v-auth-route-progress{position:fixed;inset-inline:0;bottom:env(safe-area-inset-bottom,0);z-index:10;background:var(--v-bg)}html[data-auth-hint=guest] .v-header[data-auth=wait] .v-head-auth-skeleton{visibility:hidden}
