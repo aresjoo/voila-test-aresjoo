@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[1638],{31638:function(n,e,t){t.d(e,{Dy:function(){return i},bF:function(){return u},jL:function(){return r},yR:function(){return c}});let u="2026-11-30-ladder-h-99-v9",r="2026-11-30-physical-h-99-v5",c="2026-12-02-fifty-variety-v6",f={ladder:u,physical:r,fifty:c},i=n=>f[n.scheme]}}]);
