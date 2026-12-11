@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[9925],{65080:function(s,u,e){e.d(u,{m:function(){return t}});let t=s=>{var u;return null!==(u=null==s?void 0:s.replace(/\/assets\/photography\/((?:studio-[^/?]+|scan-charizard-skyridge)\.webp)(?=\?|$)/,"/assets/products/cutout/$1"))&&void 0!==u?u:null}}}]);
